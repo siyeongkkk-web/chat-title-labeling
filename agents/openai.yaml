@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Title Labels"
+  short_description: "Organize crowded chat lists with searchable title labels"
+  default_prompt: "Use $chat-title-labeling to create a concise title-label system for this project."
