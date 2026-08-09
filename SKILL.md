@@ -56,6 +56,20 @@ Default cross-domain set:
 Replace labels only when the user's language, domain, or screen width makes a
 different compact set clearer.
 
+## Preserve visual color contrast
+
+1. When several labels will coexist in the sidebar, choose Emoji whose dominant
+   hues are easy to distinguish at a glance. Do not rely on the label text alone.
+2. Avoid assigning visually similar blue, teal, gray, or neutral Emoji to
+   different high-frequency categories. Inspect the actual title list after a
+   batch rename and revise the Emoji if the groups still blur together.
+3. Prefer a strongly separated palette for recurring categories. For example,
+   use `🔍〔探索〕` for blue exploration, `🧰〔维护〕` for red maintenance,
+   and `💜〔陪伴〕` for purple companionship; preserve any established project
+   Emoji when it remains visibly distinct.
+4. Treat Emoji appearance as platform-dependent: the color is a visual aid in
+   title text, not a guaranteed native color label.
+
 ## Deliver a usable convention
 
 Return, in this order:
